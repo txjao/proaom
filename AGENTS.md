@@ -1805,6 +1805,39 @@ IA não deve substituir:
 
 Toda saída gerada por IA deve ser identificada e revisável.
 
+## 36.10 Aprovação obrigatória antes de executar alterações
+
+O agente nunca deve executar alterações imediatamente após receber uma nova
+solicitação.
+
+Na primeira resposta sobre qualquer mudança, o agente deve apenas:
+
+1. analisar a solicitação;
+2. realizar inspeções somente de leitura quando necessárias;
+3. apresentar um resumo objetivo das alterações propostas;
+4. listar os arquivos, módulos, banco de dados ou serviços que poderão ser
+   afetados;
+5. informar riscos, suposições e decisões relevantes;
+6. aguardar a aprovação explícita do responsável pelo projeto.
+
+Antes dessa aprovação, o agente não deve:
+
+- criar, editar, mover ou excluir arquivos;
+- instalar, atualizar ou remover dependências;
+- executar migrations, seeds ou alterações no banco de dados;
+- iniciar ou alterar containers e serviços;
+- executar comandos que produzam mudanças persistentes;
+- realizar commits, pushes, pull requests ou mudanças em sistemas externos.
+
+Comandos e ferramentas estritamente de leitura podem ser usados para entender o
+estado atual e produzir uma proposta correta.
+
+Mesmo quando uma solicitação inicial usar termos como "implemente", "corrija",
+"crie" ou "altere", ela deve ser tratada primeiro como um pedido de proposta.
+A execução somente é autorizada quando o responsável aprovar explicitamente o
+resumo apresentado. Uma aprovação vale apenas para o escopo descrito naquele
+resumo; qualquer ampliação material de escopo exige nova aprovação.
+
 ---
 
 # 37. Critérios de aceitação gerais

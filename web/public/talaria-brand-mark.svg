@@ -1,0 +1,91 @@
+<svg
+  xmlns="http://www.w3.org/2000/svg"
+  viewBox="0 0 512 512"
+  role="img"
+  aria-labelledby="talaria-title talaria-description"
+>
+  <title id="talaria-title">Talaria</title>
+  <desc id="talaria-description">
+    A golden winged letter T inside a circular black seal.
+  </desc>
+
+  <defs>
+    <radialGradient id="talaria-background" cx="50%" cy="42%" r="68%">
+      <stop offset="0%" stop-color="#171612" />
+      <stop offset="100%" stop-color="#080808" />
+    </radialGradient>
+    <filter id="talaria-glow" x="-35%" y="-35%" width="170%" height="170%">
+      <feGaussianBlur stdDeviation="5" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+  </defs>
+
+  <circle cx="256" cy="256" r="248" fill="url(#talaria-background)" />
+  <circle
+    cx="256"
+    cy="256"
+    r="240"
+    fill="none"
+    stroke="#D4AF37"
+    stroke-width="10"
+  />
+  <circle
+    cx="256"
+    cy="256"
+    r="214"
+    fill="none"
+    stroke="#D4AF37"
+    stroke-opacity=".24"
+    stroke-width="3"
+  />
+
+  <g
+    fill="none"
+    stroke="#D4AF37"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+    filter="url(#talaria-glow)"
+  >
+    <path
+      d="M218 222C174 184 127 176 84 195C120 207 145 231 157 264C178 252 198 254 222 270"
+      stroke-width="15"
+    />
+    <path
+      d="M294 222C338 184 385 176 428 195C392 207 367 231 355 264C334 252 314 254 290 270"
+      stroke-width="15"
+    />
+    <path
+      d="M203 222C166 205 137 204 112 209"
+      stroke-width="7"
+      stroke-opacity=".7"
+    />
+    <path
+      d="M309 222C346 205 375 204 400 209"
+      stroke-width="7"
+      stroke-opacity=".7"
+    />
+    <path
+      d="M205 248C183 240 166 241 151 249"
+      stroke-width="7"
+      stroke-opacity=".56"
+    />
+    <path
+      d="M307 248C329 240 346 241 361 249"
+      stroke-width="7"
+      stroke-opacity=".56"
+    />
+  </g>
+
+  <g
+    fill="none"
+    stroke="#F1C75B"
+    stroke-linecap="round"
+    filter="url(#talaria-glow)"
+  >
+    <path d="M201 164H311" stroke-width="20" />
+    <path d="M256 164V366" stroke-width="20" />
+  </g>
+</svg>
